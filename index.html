@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4D-BONDE | Empowering Lives Through Prosthetic Innovation</title>
+    <meta name="description"
+        content="4D-BONDE provides innovative, accessible prosthetic arms for disabled individuals. Explore our products and support our charitable mission.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">4D-BONDE</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#mission" class="nav-link">Our Mission</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#innovation" class="nav-link">Innovation</a></li>
+                <li><a href="#testimonials" class="nav-link">Stories</a></li>
+                <li><a href="#donate" class="nav-link">Support</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-btn" id="langBtn" title="Switch Language">
+                    <span class="lang-text" id="langText">EN</span>
+                </button>
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">For Disabilities</span>
+                    <span class="title-line">For Diversity</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Multi-functional prosthetic joint system designed with "Human-Centered Engineering" – affordable,
+                    lightweight, and effective for people with upper limb disabilities
+                </p>
+                <div class="hero-cta">
+                    <a href="#products" class="btn btn-primary">Explore Products</a>
+                    <a href="#donate" class="btn btn-secondary">Support Our Mission</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="200000">0</span>
+                        <span class="stat-label">People in Vietnam with Upper Limb Disabilities</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label">Community Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5000">0</span>
+                        <span class="stat-label">Prosthetics Delivered</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/hero-arm.png" alt="Advanced Prosthetic Arm" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Mission</h2>
+                <p class="section-subtitle">Breaking barriers through accessible prosthetic technology</p>
+            </div>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="mission-title">Accessibility</h3>
+                    <p class="mission-description">Making advanced prosthetic technology affordable and accessible to
+                        everyone who needs it, regardless of economic status.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <h3 class="mission-title">Innovation</h3>
+                    <p class="mission-description">Pioneering 4D prosthetic technology with customizable fitting,
+                        intelligent sensors, and natural movement.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="mission-title">Compassion</h3>
+                    <p class="mission-description">Driven by compassion to restore independence and dignity to
+                        individuals facing physical challenges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">4D-BONDE System</h2>
+                <p class="section-subtitle">Custom socket + interchangeable tools for every daily need</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Section -->
+    <section id="innovation" class="innovation">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">4D Technology</h2>
+                <p class="section-subtitle">The future of prosthetic innovation</p>
+            </div>
+            <div class="innovation-grid">
+                <div class="innovation-feature">
+                    <div class="feature-number">01</div>
+                    <h3 class="feature-title">Custom Fitting</h3>
+                    <p class="feature-description">3D scanning and 4D modeling ensure perfect fit and comfort for each
+                        individual user.</p>
+                </div>
+                <div class="innovation-feature">
+                    <div class="feature-number">02</div>
+                    <h3 class="feature-title">Intelligent Sensors</h3>
+                    <p class="feature-description">Advanced sensors detect muscle signals for intuitive, natural
+                        movement control.</p>
+                </div>
+                <div class="innovation-feature">
+                    <div class="feature-number">03</div>
+                    <h3 class="feature-title">Lightweight Design</h3>
+                    <p class="feature-description">Carbon fiber construction provides strength without sacrificing
+                        comfort or mobility.</p>
+                </div>
+                <div class="innovation-feature">
+                    <div class="feature-number">04</div>
+                    <h3 class="feature-title">Adaptive Learning</h3>
+                    <p class="feature-description">AI-powered system learns user patterns to optimize performance over
+                        time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Stories of Hope</h2>
+                <p class="section-subtitle">Real people, real transformations</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"4D-BONDE đã cho tôi lấy lại sự tự chủ. Tôi có thể nấu ăn, làm việc
+                            và chơi với các con tôi. Đây không chỉ là tay giả—đó là cuộc sống của tôi."</p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Chị Nguyễn Thị Mai</h4>
+                            <p class="author-role">Giáo viên, Hà Nội</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Công nghệ rất tuyệt vời, nhưng điều khiến tôi cảm động nhất là lòng
+                            trắc ẩn của đội ngũ. Họ đảm bảo tôi có thể mua được và hỗ trợ tôi từng bước."</p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Anh Trần Văn Dũng</h4>
+                            <p class="author-role">Kỹ sư, TP. Hồ Chí Minh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Sau tai nạn, tôi nghĩ sự nghiệp thể thao của mình đã kết thúc. Nhờ
+                            4D-BONDE, tôi đang thi đấu lại và truyền cảm hứng cho người khác không bao giờ bỏ cuộc."</p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Anh Lê Hoàng Phúc</h4>
+                            <p class="author-role">Vận động viên, Đà Nẵng</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-nav-btn prev" id="prevTestimonial">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="testimonial-nav-btn next" id="nextTestimonial">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Support Our Mission</h2>
+                <p class="section-subtitle">Your contribution changes lives</p>
+            </div>
+            <div class="donate-content">
+                <div class="donate-info">
+                    <h3 class="donate-info-title">Make a Difference</h3>
+                    <p class="donate-info-text">Every donation helps us provide life-changing prosthetic technology to
+                        individuals who couldn't otherwise afford it.</p>
+                    <div class="impact-list">
+                        <div class="impact-item">
+                            <span class="impact-amount">$35</span>
+                            <span class="impact-description">Provides one daily living tool set</span>
+                        </div>
+                        <div class="impact-item">
+                            <span class="impact-amount">$75</span>
+                            <span class="impact-description">Covers complete socket + tool starter kit</span>
+                        </div>
+                        <div class="impact-item">
+                            <span class="impact-amount">$200</span>
+                            <span class="impact-description">Funds full 4D-BONDE system for one person</span>
+                        </div>
+                        <div class="impact-item"
+                            style="margin-top: 1rem; padding-top: 1rem; border-top: 2px solid #E9ECEF;">
+                            <span class="impact-amount" style="font-size: 1rem; color: #06D6A0;">✓ 100+</span>
+                            <span class="impact-description">Community members in Vietnam</span>
+                        </div>
+                        <div class="impact-item">
+                            <span class="impact-amount" style="font-size: 1rem; color: #06D6A0;">✓ 20+</span>
+                            <span class="impact-description">Mainstream media coverage</span>
+                        </div>
+                        <div class="impact-item">
+                            <span class="impact-amount" style="font-size: 1rem; color: #FB8500;">🏆</span>
+                            <span class="impact-description">2nd Place - Accessibility Design | 1st Place - Assistive
+                                Tech 2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="donate-form">
+                    <form id="donationForm">
+                        <div class="donation-amounts">
+                            <button type="button" class="donation-btn" data-amount="50">$50</button>
+                            <button type="button" class="donation-btn" data-amount="100">$100</button>
+                            <button type="button" class="donation-btn" data-amount="250">$250</button>
+                            <button type="button" class="donation-btn" data-amount="500">$500</button>
+                        </div>
+                        <div class="form-group">
+                            <label for="customAmount">Custom Amount</label>
+                            <input type="number" id="customAmount" placeholder="Enter custom amount" min="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="donorName">Name</label>
+                            <input type="text" id="donorName" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorEmail">Email</label>
+                            <input type="email" id="donorEmail" placeholder="your.email@example.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Donate Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">4D-BONDE</h3>
+                    <p class="footer-text">Empowering lives through innovative prosthetic technology and compassionate
+                        care.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#mission">Mission</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#innovation">Innovation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li>Email: info@4d-bonde.org</li>
+                        <li>Phone: +84 xxx xxx xxx</li>
+                        <li>Address: Vietnam</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 4D-BONDE. All rights reserved. | VSIC 2025 Competition Entry</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 class="cart-title">Shopping Cart</h3>
+            <button class="cart-close" id="cartClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically inserted here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span class="total-label">Total:</span>
+                <span class="total-amount" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content">
+            <button class="modal-close" id="checkoutModalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body">
+                <h2 style="font-family: 'Outfit', sans-serif; font-size: 2rem; font-weight: 700; color: #0A2463; margin-bottom: 1.5rem;"
+                    id="checkoutTitle">
+                    Complete Your Order
+                </h2>
+                <form id="checkoutForm">
+                    <div class="form-group">
+                        <label for="checkoutName" id="labelCheckoutName">Full Name *</label>
+                        <input type="text" id="checkoutName" placeholder="Nguyễn Văn A" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkoutPhone" id="labelCheckoutPhone">Phone Number *</label>
+                        <input type="tel" id="checkoutPhone" placeholder="+84 xxx xxx xxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkoutEmail" id="labelCheckoutEmail">Email *</label>
+                        <input type="email" id="checkoutEmail" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkoutAddress" id="labelCheckoutAddress">Delivery Address *</label>
+                        <textarea id="checkoutAddress" rows="3" placeholder="123 Đường ABC, Quận/Huyện, Thành phố"
+                            required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkoutNotes" id="labelCheckoutNotes">Additional Notes (Optional)</label>
+                        <textarea id="checkoutNotes" rows="2" placeholder="Any special requests or notes"></textarea>
+                    </div>
+                    <div style="background: #F8F9FA; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span id="orderSummaryLabel">Order Summary:</span>
+                            <span id="checkoutOrderSummary"></span>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; font-weight: 700; font-size: 1.25rem; color: #0A2463;">
+                            <span id="totalLabel">Total:</span>
+                            <span id="checkoutTotal"></span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="btnConfirmOrder">Confirm Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

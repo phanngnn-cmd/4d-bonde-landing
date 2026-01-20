@@ -1,0 +1,17 @@
+# OS files
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Antigravity/Gemini internal files
+.gemini/
+brain/
+logs/
+
+# Temporary files
+*.log
+tmp/
+node_modules/
